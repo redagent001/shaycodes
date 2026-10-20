@@ -53,3 +53,11 @@
 }
 
 .link:hover { gap: 10px; }
+
+@media (max-width: 768px) {
+  .header { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .grid { grid-template-columns: 1fr; }
+  .featured { grid-column: span 1; grid-template-columns: 1fr; }
+  .featured .preview { height: 220px; min-height: 0; }
+  .featured .info { padding: 24px; }
+}

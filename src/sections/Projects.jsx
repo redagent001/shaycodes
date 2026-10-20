@@ -1,6 +1,8 @@
 import billwiseImg  from '../assets/billwise.jpg'
 import mediahubImg  from '../assets/mediahub.jpg'
 import bnsImg       from '../assets/bns.jpg'
+import bnsShopImg   from '../assets/bns-shop.jpg'
+import houghImg     from '../assets/invigorate-hough.jpg'
 import styles from './Projects.module.css'
 
 const projects = [
@@ -28,6 +30,22 @@ const projects = [
     stack: ['React','Firebase','Tiptap','Netlify'],
     href: '#',
   },
+  {
+    id: 'invigorate-hough',
+    img: houghImg, alt: 'Invigorate Hough art gallery website',
+    type: 'Non-profit · Community Site', title: 'Invigorate Hough',
+    desc: 'Website for an outdoor public art gallery on Hough Ave in Cleveland, built with my team in partnership with the non-profit. Designed to bring more attention to the gallery and its new events in 2027, with pages for exhibitions, artists, visiting, space requests, and support.',
+    stack: ['Firebase Auth','Firestore','Netlify','Vanilla JS'],
+    href: 'https://6500hough.com/',
+  },
+  {
+    id: 'bns-digital-shop',
+    img: bnsShopImg, alt: 'BNS Digital Shop storefront preview',
+    type: 'Digital Products · Passive Income', title: 'BNS Digital Shop',
+    desc: 'My own storefront for workbooks, templates, and planners for small business owners. Payhip handles checkout and delivery, MailerLite runs the free-checklist email funnel, and Buffer schedules the content. Store opens December 1, 2026.',
+    stack: ['Payhip','MailerLite','Buffer','Netlify'],
+    href: 'https://tools.brandnamesites.com/',
+  },
 ]
 
 export default function Projects() {
@@ -39,7 +57,7 @@ export default function Projects() {
             <div className="eyebrow">Selected work</div>
             <h2>Things I've <span className="grad">shipped.</span></h2>
           </div>
-          <a href="#contact" className="btn btn-outline">See all projects →</a>
+          <a href="/#contact" onClick={(e) => { e.preventDefault(); document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }) }} className="btn btn-outline">See all projects →</a>
         </div>
 
         <div className={styles.grid}>
@@ -59,7 +77,13 @@ export default function Projects() {
                 <div className={styles.stack}>
                   {stack.map(s => <span key={s} className={styles.pill}>{s}</span>)}
                 </div>
-                <a href={href} className={styles.link}>View project →</a>
+                <a
+                  href={href}
+                  className={styles.link}
+                  {...(href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                >
+                  View project →
+                </a>
               </div>
             </div>
           ))}
