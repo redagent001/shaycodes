@@ -63,7 +63,7 @@ export default function About() {
                 { icon: '𝕏', label: 'Twitter',  href: '#' },
                 { icon: 'in', label: 'LinkedIn', href: '#' },
                 { icon: '▶', label: 'YouTube',  href: '#' },
-              ].map(({ icon, label, href }) => (
+              ].filter(({ href }) => href && href !== '#').map(({ icon, label, href }) => (
                 <a key={label} href={href} target="_blank" rel="noreferrer" className={styles.socialBtn}>
                   {icon} {label}
                 </a>

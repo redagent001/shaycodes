@@ -5,36 +5,30 @@ const posts = [
   {
     slug: '/blog/full-stack-apps',
     featured: true,
-    icon: '💼',
-    gradient: 'linear-gradient(135deg,#0d2e28 0%,#0d9e87 100%)',
-    cat: 'Business · 6 min read',
-    date: 'Jun 2026', tag: 'For Business Owners',
-    title: '5 Signs Your Business Needs a Custom Web App (Not Another SaaS Tool)',
-    desc: 'Still paying for 6 different tools that don\'t talk to each other? Here\'s how to know when it\'s time to build something purpose-made — and what that actually costs.',
+    icon: '⚡',
+    gradient: 'linear-gradient(135deg,#0a2420 0%,#0d9e87 60%,#e8622a 100%)',
+    cat: 'Development · 8 min read',
+    date: 'Jun 2026', tag: 'Full-Stack',
+    title: 'How I Build Full-Stack Apps Solo in Under a Week',
+    desc: 'A practical solo developer workflow for building full-stack apps quickly using Vite, Firebase, Netlify, and Claude Code — without getting stuck in overplanning.',
   },
   {
     slug: '/blog/flow-designer-patterns',
-    icon: '🔍',
-    gradient: 'linear-gradient(135deg,#1a1200 0%,#3d2e00 100%)',
-    cat: 'Business · 5 min',
-    date: 'May 2026', tag: 'Client Work',
-    title: 'What a Developer Actually Does in a Discovery Call',
+    icon: '🔁',
+    gradient: 'linear-gradient(135deg,#0a1a2e 0%,#0d4d6e 50%,#0d9e87 100%)',
+    cat: 'ServiceNow · 5 min read',
+    date: 'May 2026', tag: 'ServiceNow',
+    title: 'Flow Designer Patterns I Use Every Day',
   },
   {
     slug: '/blog/firestore-data-modeling',
-    icon: '⚡',
-    gradient: 'linear-gradient(135deg,#0d1a2e 0%,#0d3d6e 100%)',
-    cat: 'Dev · 7 min',
-    date: 'Apr 2026', tag: 'Development',
-    title: 'Why I Use Vite for Every Client Project Now',
+    icon: '🔥',
+    gradient: 'linear-gradient(135deg,#0d1a0a 0%,#1a4a0d 40%,#0d9e87 100%)',
+    cat: 'Firebase · 4 min read',
+    date: 'Apr 2026', tag: 'Firebase',
+    title: 'Firestore Data Modeling for Small Business Apps',
   },
 ]
-
-const teaser = {
-  slug: '/blog/firestore-data-modeling',
-  icon: '🚀', date: 'May 2026', cat: 'Dev · 8 min read',
-  title: 'My Exact Netlify + Firebase Deployment Workflow',
-}
 
 export default function Blog() {
   return (
@@ -45,7 +39,6 @@ export default function Blog() {
             <div className="eyebrow">Content</div>
             <h2>Writing & <span className="grad">sharing.</span></h2>
           </div>
-          <a href="#" className="btn btn-outline">All posts →</a>
         </div>
 
         <div className={styles.grid}>
@@ -67,18 +60,6 @@ export default function Blog() {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* Teaser row */}
-        <div className={`${styles.teaser} reveal`}>
-          <div className={styles.teaserLeft}>
-            <span className={styles.teaserIcon}>{teaser.icon}</span>
-            <div>
-              <div className={styles.teaserMeta}>{teaser.cat} · {teaser.date}</div>
-              <div className={styles.teaserTitle}>{teaser.title}</div>
-            </div>
-          </div>
-          <Link to={teaser.slug} className="btn btn-outline btn-sm">Read post →</Link>
         </div>
       </div>
     </section>

@@ -97,17 +97,17 @@ export default function Contact() {
 
                 <div className={styles.row}>
                   <div className={styles.group}>
-                    <label>Your name</label>
-                    <input name="name" type="text" placeholder="Jane Smith" value={form.name} onChange={onChange} required />
+                    <label htmlFor="c-name">Your name</label>
+                    <input id="c-name" name="name" type="text" placeholder="Jane Smith" value={form.name} onChange={onChange} required />
                   </div>
                   <div className={styles.group}>
-                    <label>Email address</label>
-                    <input name="email" type="email" placeholder="jane@company.com" value={form.email} onChange={onChange} required />
+                    <label htmlFor="c-email">Email address</label>
+                    <input id="c-email" name="email" type="email" placeholder="jane@company.com" value={form.email} onChange={onChange} required />
                   </div>
                 </div>
                 <div className={styles.group}>
-                  <label>What do you need?</label>
-                  <select name="service" value={form.service} onChange={onChange}>
+                  <label htmlFor="c-service">What do you need?</label>
+                  <select id="c-service" name="service" value={form.service} onChange={onChange}>
                     <option value="">Select a service...</option>
                     {['Web App / Portal','Workflow Automation','Brand System & Site','AI-Powered Tool','Dashboard / Analytics','Dev Consulting','Something else'].map(o => (
                       <option key={o}>{o}</option>
@@ -115,8 +115,8 @@ export default function Contact() {
                   </select>
                 </div>
                 <div className={styles.group}>
-                  <label>Tell me about your project</label>
-                  <textarea name="message" rows={4} placeholder="Give me the overview — what you're building, timeline, and budget range..." value={form.message} onChange={onChange} />
+                  <label htmlFor="c-message">Tell me about your project</label>
+                  <textarea id="c-message" name="message" rows={4} placeholder="Give me the overview — what you're building, timeline, and budget range..." value={form.message} onChange={onChange} />
                 </div>
                 {status === 'error' && (
                   <p style={{ color: '#ff6b6b', fontSize: '13px', fontFamily: 'var(--mono)' }}>

@@ -23,6 +23,7 @@ import BlogFirestore from './pages/BlogFirestore.jsx'
 // Whitepaper pages
 import WhitepaperBuildBuyHire from './pages/WhitepaperBuildBuyHire.jsx'
 import WhitepaperAppAudit from './pages/WhitepaperAppAudit.jsx'
+import NotFound from './pages/NotFound.jsx'
 
 function Home() {
   return (
@@ -58,6 +59,7 @@ export default function App() {
         <Route path="/resources/build-buy-hire" element={<WhitepaperBuildBuyHire />} />
         <Route path="/resources/app-audit" element={<WhitepaperAppAudit />} />
         <Route path="/resources/solo-dev-stack" element={<WhitepaperSoloDevStack />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />
       <ScrollReveal />

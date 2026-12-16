@@ -9,15 +9,17 @@ body {
   color: var(--text-1);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
-  cursor: none;
 }
 
 ::-webkit-scrollbar { width: 4px; }
 ::-webkit-scrollbar-track { background: var(--bg-0); }
 ::-webkit-scrollbar-thumb { background: var(--bg-4); border-radius: 99px; }
 
-a { cursor: none; }
-button { cursor: none; }
+@media (hover: hover) and (pointer: fine) {
+  body, a, button, .btn { cursor: none; }
+}
+
+:focus-visible { outline: 2px solid var(--teal-hi); outline-offset: 3px; }
 
 /* Typography */
 h1, h2, h3, h4 { font-family: var(--display); }
@@ -61,7 +63,6 @@ section { padding: 120px 0; }
   text-decoration: none;
   transition: all 0.18s ease;
   white-space: nowrap;
-  cursor: none;
   background: none;
 }
 .btn-primary { background: var(--teal); color: #fff; border-color: var(--teal); }
@@ -94,3 +95,9 @@ section { padding: 120px 0; }
 @keyframes floatCard { 0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)} }
 @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.6;transform:scale(0.8)} }
 @keyframes fadeUp { from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)} }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  .reveal { opacity: 1; transform: none; }
+}

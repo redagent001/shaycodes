@@ -63,7 +63,7 @@ function Gate({ onUnlock }) {
           </button>
         </div>
         <p className={styles.gateFine}>// No spam. Unsubscribe anytime.</p>
-        <span className={styles.gateSkip} onClick={onUnlock}>Skip for now — just let me read it</span>
+        <button type="button" className={styles.gateSkip} onClick={onUnlock}>Skip for now — just let me read it</button>
       </div>
     </div>
   )

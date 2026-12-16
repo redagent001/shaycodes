@@ -12,7 +12,7 @@ const projects = [
     type: 'Finance App · Full-stack', title: 'BillWise',
     desc: 'Personal finance app with debt payoff planner, safe-to-spend calculator, income reports, and real-time Firestore sync. Deployed on Netlify with Firebase backend.',
     stack: ['Vite','Firebase','Firestore','Netlify','JavaScript'],
-    href: '#',
+    href: null,
   },
   {
     id: 'mediahub',
@@ -20,7 +20,7 @@ const projects = [
     type: 'Internal Tool · Dashboard', title: 'MediaHub',
     desc: 'Media publishing dashboard with 16 routes, dark luxury design, and Supabase-ready mock data across 6 brands.',
     stack: ['Vite','TypeScript','Tailwind','Supabase'],
-    href: '#',
+    href: null,
   },
   {
     id: 'bns',
@@ -28,7 +28,7 @@ const projects = [
     type: 'Marketing Site · Brand System', title: 'BrandNameSites',
     desc: 'Full Vite + React marketing site with Firebase Firestore, 4-step lead capture quiz, dynamic blog, and Tiptap admin dashboard.',
     stack: ['React','Firebase','Tiptap','Netlify'],
-    href: '#',
+    href: 'https://brandnamesites.com/',
   },
   {
     id: 'invigorate-hough',
@@ -57,7 +57,7 @@ export default function Projects() {
             <div className="eyebrow">Selected work</div>
             <h2>Things I've <span className="grad">shipped.</span></h2>
           </div>
-          <a href="/#contact" onClick={(e) => { e.preventDefault(); document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }) }} className="btn btn-outline">See all projects →</a>
+          <a href="/#contact" onClick={(e) => { e.preventDefault(); document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }) }} className="btn btn-outline">Start a project →</a>
         </div>
 
         <div className={styles.grid}>
@@ -77,13 +77,18 @@ export default function Projects() {
                 <div className={styles.stack}>
                   {stack.map(s => <span key={s} className={styles.pill}>{s}</span>)}
                 </div>
-                <a
-                  href={href}
-                  className={styles.link}
-                  {...(href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-                >
-                  View project →
-                </a>
+                {href ? (
+                  <a
+                    href={href}
+                    className={styles.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View project →
+                  </a>
+                ) : (
+                  <span className={styles.soon}>Case study coming soon</span>
+                )}
               </div>
             </div>
           ))}
