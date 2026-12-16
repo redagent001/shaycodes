@@ -79,7 +79,12 @@ export function headHtml(path) {
     `<meta data-seo property="og:title" content="${esc(r.title)}" />`,
     `<meta data-seo property="og:description" content="${esc(r.description)}" />`,
     `<meta data-seo property="og:url" content="${url}" />`,
-    `<meta data-seo name="twitter:card" content="summary" />`,
+    `<meta data-seo property="og:image" content="${SITE_URL}/og-image.png" />`,
+    `<meta data-seo property="og:image:width" content="1200" />`,
+    `<meta data-seo property="og:image:height" content="630" />`,
+    `<meta data-seo property="og:image:alt" content="ShayCodes: Build smarter. Work better. Go beyond the code." />`,
+    `<meta data-seo name="twitter:card" content="summary_large_image" />`,
+    `<meta data-seo name="twitter:image" content="${SITE_URL}/og-image.png" />`,
     `<meta data-seo name="twitter:title" content="${esc(r.title)}" />`,
     `<meta data-seo name="twitter:description" content="${esc(r.description)}" />`,
   ]

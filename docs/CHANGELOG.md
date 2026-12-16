@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased] — branch `phase-1-headers`
+
+### Added
+- **Security headers (T10)** in `netlify.toml`: Content-Security-Policy (own scripts only, Google Fonts, inline styles, same-origin fetch/forms, no framing), X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-Policy; immutable caching for `/assets/*`. Tested in a browser on 5 routes with the exact header: 0 CSP violations.
+- **Share image** `public/og-image.png` (1200x630, maroon, tagline) plus `og:image`, size, alt and `twitter:card=summary_large_image` on every route.
+
 ## [Unreleased] — branch `phase-1-audit`
 
 ### Changed (after approval, 2026-12-16)
