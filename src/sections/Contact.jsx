@@ -51,7 +51,7 @@ export default function Contact() {
               {[
                 { icon:'✉', label:'Email', val:'shay.codes.dev@gmail.com', href:'mailto:shay.codes.dev@gmail.com' },
                 { icon:'⌥', label:'GitHub', val:'github.com/redagent001', href:'https://github.com/redagent001' },
-                { icon:'📅', label:'Book a call', val:'redagentsol.com/intake', href:'https://redagentsol.com/intake' },
+                { icon:'📅', label:'Book a call', val:'Booked via Red Agent Solutions', href:'https://redagentsol.com/intake' },
               ].map(({ icon, label, val, href }) => (
                 <a key={label} href={href} target="_blank" rel="noreferrer" className={styles.item}>
                   <div className={styles.itemIcon}>{icon}</div>
@@ -67,9 +67,9 @@ export default function Contact() {
           <div className={`${styles.formWrap} reveal reveal-delay-2`}>
             <h3>Send a message</h3>
             <p className={styles.formSub}>
-              Have a question?{' '}
+              Prefer to talk?{' '}
               <a href="https://redagentsol.com/intake" target="_blank" rel="noreferrer">
-                Book a call directly →
+                Book a call through Red Agent Solutions →
               </a>
             </p>
 

@@ -5,7 +5,7 @@ const papers = [
   {
     slug: '/resources/build-buy-hire',
     icon: '⚖️',
-    gradient: 'linear-gradient(135deg,#0a2420 0%,#0d9e87 60%,#e8622a 100%)',
+    gradient: 'linear-gradient(135deg,#1f0a12 0%,#8a1c3c 60%,#e58b6a 100%)',
     badge: '✓ Free Access', badgeStyle: 'free',
     cat: 'Decision Framework · 12 min',
     title: 'Build vs Buy vs Hire',
@@ -15,7 +15,7 @@ const papers = [
   {
     slug: '/resources/app-audit',
     icon: '🔍',
-    gradient: 'linear-gradient(135deg,#1a0a00 0%,#6e2a0d 50%,#e8622a 100%)',
+    gradient: 'linear-gradient(135deg,#240b14 0%,#7a2a2a 50%,#e58b6a 100%)',
     badge: '⚿ Free — Email Required', badgeStyle: 'gated',
     cat: 'Audit Framework · 15 min',
     title: 'The Small Business App Audit',
@@ -25,7 +25,7 @@ const papers = [
   {
     slug: '/resources/solo-dev-stack',
     icon: '🚀',
-    gradient: 'linear-gradient(135deg,#0d1a2e 0%,#0d3d6e 100%)',
+    gradient: 'linear-gradient(135deg,#2a0d1a 0%,#5c1229 100%)',
     badge: '⚿ Free — Email Required', badgeStyle: 'gated',
     cat: 'Developer Guide · ~20 min',
     title: 'The Solo Dev Stack',

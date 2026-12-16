@@ -14,10 +14,12 @@ Status legend: ✅ passed on the audit branch · ⬜ not yet done · ➖ not app
 | Contact form labels associated | ✅ |
 | Contact form submits on Netlify deploy preview | ⬜ (production form is healthy: 2 submissions) |
 | Whitepaper email gate subscribes a test address after deploy | ⬜ |
-| Mobile layout at 360 / 768 / 1024 | ⬜ (T08) |
+| Mobile layout at 360 / 768 / 1280: no horizontal overflow, menu opens and closes | ✅ |
+| Hydration of prerendered pages: no console errors | ✅ |
+| Per-page title/canonical in served HTML; unknown URL gets noindex and no canonical | ✅ |
 | Keyboard-only walk-through of every page | ⬜ |
 | axe / Lighthouse accessibility | ⬜ (T35) |
-| Link preview (OG) for each page | ⬜ (T11/T14) |
+| Link preview (OG) for each page | ⚠ tags present; no OG image yet |
 | Payments in test mode | ➖ |
 | Auth and role permissions | ➖ |
 

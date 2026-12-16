@@ -78,7 +78,7 @@ export default function WhitepaperSoloDevStack() {
   return (
     <>
       {!unlocked && <Gate onUnlock={() => setUnlocked(true)} />}
-      <PostCover gradient="linear-gradient(135deg,#0d1a2e 0%,#0d3d6e 50%,#0d9e87 100%)" icon="🚀" />
+      <PostCover gradient="linear-gradient(135deg,#2a0d1a 0%,#5c1229 50%,#8a1c3c 100%)" icon="🚀" />
       <PostLayout>
         <PostHero
           category="Developer Guide · Gated Whitepaper"
@@ -103,24 +103,24 @@ export default function WhitepaperSoloDevStack() {
           <p>Every project I start follows the same scaffold. This consistency means I never waste time figuring out folder structure — I just build.</p>
           <h3>1. Vite Init</h3>
           <ul>
-            <li>Run <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>npm create vite@latest my-app -- --template react</code></li>
-            <li>Remove boilerplate — delete <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>App.css</code>, clear <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>App.jsx</code></li>
-            <li>Create folder structure: <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>src/components</code>, <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>src/pages</code>, <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>src/hooks</code>, <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>src/styles</code>, <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>src/utils</code></li>
-            <li>Set up CSS tokens in <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>src/styles/tokens.css</code> before writing a single component</li>
+            <li>Run <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>npm create vite@latest my-app -- --template react</code></li>
+            <li>Remove boilerplate — delete <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>App.css</code>, clear <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>App.jsx</code></li>
+            <li>Create folder structure: <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>src/components</code>, <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>src/pages</code>, <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>src/hooks</code>, <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>src/styles</code>, <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>src/utils</code></li>
+            <li>Set up CSS tokens in <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>src/styles/tokens.css</code> before writing a single component</li>
           </ul>
           <h3>2. Git + GitHub</h3>
           <ul>
-            <li>Run <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>git init</code> immediately — before any code</li>
-            <li>Create <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>.gitignore</code> — always include <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>.env</code>, <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>node_modules</code>, <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>dist</code></li>
-            <li>Use <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>gh repo create</code> to create the GitHub repo and push in one command</li>
-            <li>Commit message convention: <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>feat:</code>, <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>fix:</code>, <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>chore:</code>, <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>docs:</code></li>
+            <li>Run <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>git init</code> immediately — before any code</li>
+            <li>Create <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>.gitignore</code> — always include <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>.env</code>, <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>node_modules</code>, <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>dist</code></li>
+            <li>Use <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>gh repo create</code> to create the GitHub repo and push in one command</li>
+            <li>Commit message convention: <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>feat:</code>, <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>fix:</code>, <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>chore:</code>, <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>docs:</code></li>
           </ul>
           <h3>3. Environment Variables</h3>
           <ul>
-            <li>Create <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>.env</code> at root for local dev — never commit it</li>
+            <li>Create <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>.env</code> at root for local dev — never commit it</li>
             <li>All Firebase config goes in env vars — never hardcode keys in source</li>
             <li>Add the same vars to Netlify dashboard under Site settings → Environment variables</li>
-            <li>Prefix all Vite env vars with <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>VITE_</code> so they're accessible in the browser</li>
+            <li>Prefix all Vite env vars with <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>VITE_</code> so they're accessible in the browser</li>
           </ul>
 
           <h2>Firebase Setup</h2>
@@ -129,21 +129,21 @@ export default function WhitepaperSoloDevStack() {
           <ul>
             <li>Enable Email/Password auth in Firebase console as the default</li>
             <li>Add Google OAuth as a second option — most clients expect it</li>
-            <li>Create a <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>src/hooks/useAuth.js</code> hook that wraps <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>onAuthStateChanged</code> — use this everywhere</li>
-            <li>Wrap your router in an <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>AuthProvider</code> context so auth state is globally available</li>
+            <li>Create a <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>src/hooks/useAuth.js</code> hook that wraps <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>onAuthStateChanged</code> — use this everywhere</li>
+            <li>Wrap your router in an <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>AuthProvider</code> context so auth state is globally available</li>
           </ul>
           <h3>Firestore Structure</h3>
           <p>Plan your collections before writing any queries. My default starting structure for client apps:</p>
           <ul>
-            <li><code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>/users/{'{userId}'}</code> — profile, role, businessId, createdAt</li>
-            <li><code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>/businesses/{'{businessId}'}</code> — name, owner, plan, settings</li>
-            <li><code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>/records/{'{recordId}'}</code> — businessId, createdBy, category, status, data</li>
+            <li><code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>/users/{'{userId}'}</code> — profile, role, businessId, createdAt</li>
+            <li><code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>/businesses/{'{businessId}'}</code> — name, owner, plan, settings</li>
+            <li><code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>/records/{'{recordId}'}</code> — businessId, createdBy, category, status, data</li>
           </ul>
           <h3>Security Rules</h3>
           <ul>
-            <li>Default to <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>deny all</code> and open up explicitly — never start with open rules</li>
-            <li>Always check <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>request.auth != null</code> before allowing any read or write</li>
-            <li>Use <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>request.auth.uid == resource.data.userId</code> to lock records to their owner</li>
+            <li>Default to <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>deny all</code> and open up explicitly — never start with open rules</li>
+            <li>Always check <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>request.auth != null</code> before allowing any read or write</li>
+            <li>Use <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>request.auth.uid == resource.data.userId</code> to lock records to their owner</li>
             <li>Test rules in the Firebase console Rules Playground before deploying</li>
           </ul>
           <Callout variant="orange"><strong>Most Firebase security issues come from rules that are too open.</strong> Set up proper rules on day one — retrofitting them after data exists is painful.</Callout>
@@ -151,26 +151,26 @@ export default function WhitepaperSoloDevStack() {
           <h2>Netlify Deployment</h2>
           <p>Netlify turns a GitHub push into a live URL. Here's how I configure it for every project.</p>
           <h3>netlify.toml</h3>
-          <p>Every project gets a <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>netlify.toml</code> at the root. The minimum config:</p>
+          <p>Every project gets a <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>netlify.toml</code> at the root. The minimum config:</p>
           <ul>
-            <li><code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>build.command = "npm run build"</code></li>
-            <li><code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>build.publish = "dist"</code></li>
-            <li>SPA redirect rule: <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>from = "/*" to = "/index.html" status = 200</code> — without this, every page refresh on a React Router route returns a 404</li>
+            <li><code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>build.command = "npm run build"</code></li>
+            <li><code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>build.publish = "dist"</code></li>
+            <li>SPA redirect rule: <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>from = "/*" to = "/index.html" status = 200</code> — without this, every page refresh on a React Router route returns a 404</li>
           </ul>
           <h3>3 Environments</h3>
           <p>I run every client project across three Netlify sites connected to the same GitHub repo:</p>
           <ul>
-            <li><strong>Production</strong> — deploys from <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>main</code> branch. Real Firebase project. Client-facing.</li>
-            <li><strong>Development</strong> — deploys from <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>dev</code> branch. Separate Firebase project with test data.</li>
-            <li><strong>Test/Staging</strong> — deploys from <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>staging</code> branch. Used for client review before pushing to prod.</li>
+            <li><strong>Production</strong> — deploys from <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>main</code> branch. Real Firebase project. Client-facing.</li>
+            <li><strong>Development</strong> — deploys from <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>dev</code> branch. Separate Firebase project with test data.</li>
+            <li><strong>Test/Staging</strong> — deploys from <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>staging</code> branch. Used for client review before pushing to prod.</li>
           </ul>
           <Callout>Three environments sounds like overhead but it saves you from the worst mistake in client work: pushing broken code to production while a client is using the app.</Callout>
 
           <h2>The Development Workflow</h2>
           <p>A consistent workflow means you never wonder what state your code is in.</p>
           <ul>
-            <li>Always work on a feature branch — never commit directly to <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>main</code></li>
-            <li>Branch naming: <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>feat/feature-name</code>, <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>fix/bug-description</code></li>
+            <li>Always work on a feature branch — never commit directly to <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>main</code></li>
+            <li>Branch naming: <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>feat/feature-name</code>, <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>fix/bug-description</code></li>
             <li>Merge feature → dev → staging → main in order</li>
             <li>Use Netlify deploy previews to share work-in-progress with clients — every branch gets its own URL automatically</li>
             <li>Keep commits small and specific — one feature or fix per commit</li>
@@ -187,16 +187,16 @@ export default function WhitepaperSoloDevStack() {
           </ul>
           <h3>How to write them</h3>
           <ul>
-            <li>Create <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>netlify/functions/your-function.js</code> at the project root</li>
-            <li>Export a <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>handler</code> async function that receives <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>event</code> and <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>context</code></li>
-            <li>Always return <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>{'{statusCode, headers, body}'}</code> — body must be a string</li>
-            <li>Access env vars via <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>process.env.YOUR_VAR</code> — they're set in Netlify dashboard</li>
-            <li>Call from the frontend at <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>/.netlify/functions/your-function</code></li>
+            <li>Create <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>netlify/functions/your-function.js</code> at the project root</li>
+            <li>Export a <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>handler</code> async function that receives <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>event</code> and <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>context</code></li>
+            <li>Always return <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>{'{statusCode, headers, body}'}</code> — body must be a string</li>
+            <li>Access env vars via <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>process.env.YOUR_VAR</code> — they're set in Netlify dashboard</li>
+            <li>Call from the frontend at <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>/.netlify/functions/your-function</code></li>
           </ul>
 
           <h2>Common Patterns</h2>
           <h3>Protected Routes</h3>
-          <p>Wrap any route that requires auth in a <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>ProtectedRoute</code> component that checks <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>useAuth()</code> and redirects to login if the user isn't authenticated. Never rely on hiding UI elements alone — always protect at the route level.</p>
+          <p>Wrap any route that requires auth in a <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>ProtectedRoute</code> component that checks <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>useAuth()</code> and redirects to login if the user isn't authenticated. Never rely on hiding UI elements alone — always protect at the route level.</p>
           <h3>Form Handling</h3>
           <ul>
             <li>For public forms (contact, lead capture) — use Netlify Forms, zero backend needed</li>
@@ -204,7 +204,7 @@ export default function WhitepaperSoloDevStack() {
             <li>For forms that trigger side effects (emails, notifications) — POST to a Netlify Function</li>
           </ul>
           <h3>Real-Time Data</h3>
-          <p>Use Firestore's <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>onSnapshot</code> listener instead of <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>getDocs</code> whenever the UI needs to stay in sync with the database. Wrap it in a <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>useEffect</code> and always return the unsubscribe function to prevent memory leaks.</p>
+          <p>Use Firestore's <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>onSnapshot</code> listener instead of <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>getDocs</code> whenever the UI needs to stay in sync with the database. Wrap it in a <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>useEffect</code> and always return the unsubscribe function to prevent memory leaks.</p>
 
           <h2>Lessons from Real Projects</h2>
           <p>These are things I learned the hard way — so you don't have to.</p>
@@ -213,7 +213,7 @@ export default function WhitepaperSoloDevStack() {
             <li><strong>MediaHub</strong> — mock data architecture matters. Building with realistic data shapes from day one means the switch to real data is seamless.</li>
             <li><strong>BrandNameSites</strong> — every form submission should write a structured Firestore record, even if you're not using it yet. That data becomes your CRM.</li>
             <li><strong>All projects</strong> — set up your three environments before you write any code. Retrofitting them after the project is built is painful and risky.</li>
-            <li><strong>All projects</strong> — document your environment variables in a <code style={{fontFamily:'var(--mono)',color:'var(--teal)',fontSize:'14px'}}>.env.example</code> file. Future you will thank present you.</li>
+            <li><strong>All projects</strong> — document your environment variables in a <code style={{fontFamily:'var(--mono)',color:'var(--brand)',fontSize:'14px'}}>.env.example</code> file. Future you will thank present you.</li>
           </ul>
 
           <h2>The Full Scaffold Checklist</h2>

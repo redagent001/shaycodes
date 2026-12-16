@@ -6,7 +6,7 @@ const posts = [
     slug: '/blog/full-stack-apps',
     featured: true,
     icon: '⚡',
-    gradient: 'linear-gradient(135deg,#0a2420 0%,#0d9e87 60%,#e8622a 100%)',
+    gradient: 'linear-gradient(135deg,#1f0a12 0%,#8a1c3c 60%,#e58b6a 100%)',
     cat: 'Development · 8 min read',
     date: 'Jun 2026', tag: 'Full-Stack',
     title: 'How I Build Full-Stack Apps Solo in Under a Week',
@@ -15,7 +15,7 @@ const posts = [
   {
     slug: '/blog/flow-designer-patterns',
     icon: '🔁',
-    gradient: 'linear-gradient(135deg,#0a1a2e 0%,#0d4d6e 50%,#0d9e87 100%)',
+    gradient: 'linear-gradient(135deg,#2a0d1a 0%,#5c1229 50%,#8a1c3c 100%)',
     cat: 'ServiceNow · 5 min read',
     date: 'May 2026', tag: 'ServiceNow',
     title: 'Flow Designer Patterns I Use Every Day',
@@ -23,7 +23,7 @@ const posts = [
   {
     slug: '/blog/firestore-data-modeling',
     icon: '🔥',
-    gradient: 'linear-gradient(135deg,#0d1a0a 0%,#1a4a0d 40%,#0d9e87 100%)',
+    gradient: 'linear-gradient(135deg,#1a0a0f 0%,#4a1226 40%,#8a1c3c 100%)',
     cat: 'Firebase · 4 min read',
     date: 'Apr 2026', tag: 'Firebase',
     title: 'Firestore Data Modeling for Small Business Apps',

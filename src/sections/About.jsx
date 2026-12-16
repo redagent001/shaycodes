@@ -19,10 +19,6 @@ export default function About() {
               alt="Shay"
               className={styles.photo}
             />
-            <div className={styles.corner}>
-              <div className={styles.cornerNum}>30+</div>
-              <div className={styles.cornerLbl}>Projects<br/>shipped</div>
-            </div>
           </div>
 
           {/* COPY */}

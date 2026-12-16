@@ -37,6 +37,12 @@
 
 Lead source · audience type · interests · resource downloaded · service requested · lead status · **marketing consent (separate checkbox)** · referral source · conversion event. Stored as MailerLite fields/groups first; Firestore `leads` when the admin exists. Transactional email (booking confirmations) is kept separate from marketing consent.
 
+## Decisions made (2026-12-16)
+
+- **Brand of record: maroon** (fill `#8a1c3c`, tints `#e06a8c` / `#ee8da8`, accent `#f0a878` on a warm near-black). Logo wordmark unchanged.
+- **Booking wording (applied):** "Discovery calls for custom builds are booked through Red Agent Solutions, the development company I run." Contact: "Prefer to talk? Book a call through Red Agent Solutions →".
+- **Proof points:** unverified stats removed. Add numbers back only as a listable project count, or approved testimonials.
+
 ## Open positioning decisions (need you)
 
 1. Brand of record for the visual identity: the live site is teal `#0d9e87` + orange `#e8622a` on near-black. The static pages built earlier in this chat used maroon and an n8n-style orange. Which is the identity to keep? (The brief says not to change established brand colours.)

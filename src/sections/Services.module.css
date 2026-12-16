@@ -21,7 +21,7 @@
   content: '';
   position: absolute; top: 0; left: 0; right: 0;
   height: 2px;
-  background: linear-gradient(90deg, var(--teal), var(--orange), transparent);
+  background: linear-gradient(90deg, var(--brand), var(--accent), transparent);
   opacity: 0;
   transition: opacity 0.2s;
 }
@@ -46,4 +46,9 @@
   background: var(--bg-3);
   border-radius: 4px;
   font-family: var(--mono); font-size: 10px; color: var(--text-3);
+}
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; }
+  .intro { margin-bottom: 40px; }
 }

@@ -2,6 +2,13 @@
 
 ## [Unreleased] — branch `phase-1-audit`
 
+### Changed (after approval, 2026-12-16)
+- **Brand: maroon.** New tokens in `src/styles/tokens.css`: `--brand-fill #8a1c3c` (solid fills; white text 9.1:1), `--brand #e06a8c` / `--brand-hi` (text and borders on dark), `--accent #f0a878`. Surfaces have a faint warm tint. `--text-3` raised to pass AA. `--teal`/`--orange` variables renamed `--brand`/`--accent`.
+- **Removed unverified proof:** hero stats (30+ / 5+ / 100%) and the About "30+ Projects shipped" badge.
+- **Booking handoff wording** added under the hero buttons and in Contact: "Discovery calls for custom builds are booked through Red Agent Solutions, the development company I run."
+- **Mobile layout:** hamburger menu (<=900px), single-column hero/about/services/blog/resources/contact, stacked footer, article padding, custom cursor hidden on touch devices.
+- **Per-page SEO without new dependencies:** `src/seo.js` route map, `RouteSeo` (client head updates), `scripts/prerender.mjs` (build-time HTML + head for all 7 public routes, JSON-LD for home and articles). `netlify.toml` fallback now serves `/app-shell.html` so unknown URLs are not hydrated as the homepage. Build command unchanged (`npm run build`).
+
 ### Fixed
 - Homepage blog cards now show the three real articles; titles match each article's H1 (previously all four cards mismatched, and two pointed to the same URL).
 - Removed dead `href="#"` links: "All posts →", Twitter, LinkedIn, YouTube (shown again once real URLs exist).

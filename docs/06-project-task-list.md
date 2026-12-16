@@ -9,17 +9,17 @@ Status key: Backlog · Ready · In Progress · Blocked · In Review · Completed
 | T01 | Audit repo, deployment and integrations | 1 | High | Completed | — | M |
 | T02 | Write Phase 1 documentation set | 1 | High | In Review | T01 | M |
 | T03 | Apply low-risk verified fixes on branch phase-1-audit | 1 | High | In Review | T01 | S |
-| T04 | Merge phase-1-audit and deploy to production | 1 | High | Blocked | T03; approval | S |
-| T05 | Confirm proof points for hero and about | 1 | High | Blocked | approval + Shay's numbers | S |
-| T06 | Confirm brand of record (palette/logo) | 1 | High | Blocked | approval | S |
+| T04 | Merge phase-1-audit and deploy to production | 1 | High | In Progress | T03; approval | S |
+| T05 | Confirm proof points for hero and about | 1 | High | Completed | approval + Shay's numbers | S |
+| T06 | Confirm brand of record (palette/logo) | 1 | High | Completed | approval | S |
 | T07 | Review duplicate Netlify projects | 1 | Low | Backlog | T04 | S |
-| T08 | Mobile responsive pass | 1 | High | Ready | T03 | M |
-| T09 | Contrast and design-token fixes | 1 | Medium | Blocked | T06 | S |
+| T08 | Mobile responsive pass | 1 | High | In Review | T03 | M |
+| T09 | Contrast and design-token fixes | 1 | Medium | In Review | T06 | S |
 | T10 | Add security headers | 1 | Medium | Ready | T03 | S |
-| T11 | Decide SEO rendering approach (ADR-002) | 1 | High | Blocked | approval for new dependencies | M |
+| T11 | Decide SEO rendering approach (ADR-002) | 1 | High | Completed | approval for new dependencies | M |
 | T12 | Content data modules | 2 | High | Ready | T03 | M |
 | T13 | Article and resource index pages | 2 | High | Backlog | T12 | M |
-| T14 | Shared SEO head component | 2 | High | Blocked | T11 | M |
+| T14 | Shared SEO head component | 2 | High | In Review | T11 | M |
 | T15 | Homepage restructure | 2 | High | Blocked | T05,T06,T08,T12 | L |
 | T16 | Service pages | 2 | High | Backlog | T12,T15 | M |
 | T17 | Portfolio and case-study template | 2 | High | Backlog | T12 | M |

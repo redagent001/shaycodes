@@ -24,6 +24,7 @@ import BlogFirestore from './pages/BlogFirestore.jsx'
 import WhitepaperBuildBuyHire from './pages/WhitepaperBuildBuyHire.jsx'
 import WhitepaperAppAudit from './pages/WhitepaperAppAudit.jsx'
 import NotFound from './pages/NotFound.jsx'
+import RouteSeo from './components/RouteSeo.jsx'
 
 function Home() {
   return (
@@ -49,6 +50,7 @@ export default function App() {
 
   return (
     <>
+      <RouteSeo />
       <Cursor />
       <Nav />
       <Routes>

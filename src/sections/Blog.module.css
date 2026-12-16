@@ -47,7 +47,7 @@
 
 .read {
   display: inline-flex; align-items: center; gap: 6px;
-  font-size: 12px; font-weight: 600; color: var(--orange);
+  font-size: 12px; font-weight: 600; color: var(--accent);
   text-decoration: none;
   transition: gap 0.15s;
 }
@@ -67,3 +67,7 @@
 .teaserIcon { font-size: 24px; }
 .teaserMeta { font-family: var(--mono); font-size: 11px; color: var(--text-3); letter-spacing: 1px; margin-bottom: 4px; }
 .teaserTitle { font-size: 15px; font-weight: 600; }
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; }
+}

@@ -136,3 +136,7 @@ A full axe/Lighthouse pass is scheduled for Phase 6; the above is from source re
 ## 12. What can be reused
 
 Everything structural: routing, PostLayout components, design tokens, section components, Netlify config, the subscribe function (with hardening), the three articles and three resources, the project card system. **No rebuild is justified** (Development Rule 4).
+
+## 13. Update — 2026-12-16 (after approvals)
+
+Resolved on branch `phase-1-audit`: unverified stats removed (§5), booking handoff worded (issue 3), maroon brand applied and contrast failures fixed (§8: all text now >= 4.5:1, white on fill 9.1:1), mobile layout added (hamburger nav, single-column sections, 0 px horizontal overflow at 360/768/1280), per-page titles/descriptions/canonical/OG/JSON-LD via build-time prerender (§7). Still open: OG image, structured data beyond Person/WebSite/Article, security headers, `subscribe` hardening, React Router 7 / Vite upgrades, and the items in the Content Inventory. GitHub `master` was found at commit `90bee29`, which already contained the Projects update but not the `subscribe.js` ESM fix; this branch includes it.

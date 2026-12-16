@@ -75,7 +75,7 @@ export default function WhitepaperAppAudit() {
   return (
     <>
       {!unlocked && <Gate onUnlock={() => setUnlocked(true)} />}
-      <PostCover gradient="linear-gradient(135deg,#1a0a00 0%,#6e2a0d 50%,#e8622a 100%)" icon="🔍" />
+      <PostCover gradient="linear-gradient(135deg,#240b14 0%,#7a2a2a 50%,#e58b6a 100%)" icon="🔍" />
       <PostLayout>
         <PostHero
           category="Audit Framework · Gated Whitepaper"

@@ -11,7 +11,7 @@
   transition: all 0.2s ease;
 }
 
-.card:hover { transform: translateY(-3px); border-color: rgba(13,158,135,0.35); }
+.card:hover { transform: translateY(-3px); border-color: rgba(224,106,140,0.35); }
 .dimmed { opacity: 0.6; pointer-events: none; }
 
 .thumb {
@@ -30,7 +30,7 @@
 }
 
 .free   { background: rgba(45,216,122,0.15); border: 1px solid rgba(45,216,122,0.3); color: #2dd87a; }
-.gated  { background: rgba(232,98,42,0.15);  border: 1px solid rgba(232,98,42,0.3);  color: var(--orange); }
+.gated  { background: rgba(240,168,120,0.15);  border: 1px solid rgba(240,168,120,0.3);  color: var(--accent); }
 .soon   { background: rgba(160,160,160,0.1); border: 1px solid rgba(160,160,160,0.2); color: var(--text-3); }
 
 .info { padding: 24px; }
@@ -46,6 +46,10 @@
 }
 
 .link:hover { gap: 10px; }
-.orange { color: var(--orange); }
-.teal   { color: var(--teal); }
+.orange { color: var(--accent); }
+.teal   { color: var(--brand); }
 .muted  { color: var(--text-3); pointer-events: none; }
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; }
+}

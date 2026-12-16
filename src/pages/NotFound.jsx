@@ -1,17 +1,6 @@
-import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 
 export default function NotFound() {
-  useEffect(() => {
-    const meta = document.createElement('meta')
-    meta.name = 'robots'
-    meta.content = 'noindex'
-    document.head.appendChild(meta)
-    const prev = document.title
-    document.title = 'Page not found — ShayCodes'
-    return () => { document.head.removeChild(meta); document.title = prev }
-  }, [])
-
   return (
     <main style={{ minHeight: '70vh', display: 'grid', placeItems: 'center', padding: '140px 24px 80px', textAlign: 'center' }}>
       <div>

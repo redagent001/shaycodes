@@ -1,7 +1,7 @@
 .dot {
   position: fixed;
   width: 10px; height: 10px;
-  background: var(--orange);
+  background: var(--accent);
   border-radius: 50%;
   pointer-events: none;
   z-index: 9999;
@@ -12,7 +12,7 @@
 .ring {
   position: fixed;
   width: 36px; height: 36px;
-  border: 1px solid rgba(13,158,135,0.5);
+  border: 1px solid rgba(224,106,140,0.5);
   border-radius: 50%;
   pointer-events: none;
   z-index: 9998;
@@ -23,5 +23,9 @@
 :global(a:hover) ~ .ring,
 :global(button:hover) ~ .ring {
   width: 52px; height: 52px;
-  border-color: var(--teal);
+  border-color: var(--brand);
+}
+
+@media (hover: none), (pointer: coarse) {
+  .dot, .ring { display: none; }
 }
