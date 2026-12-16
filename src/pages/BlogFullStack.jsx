@@ -3,7 +3,7 @@ import PostLayout, { PostCover, PostHero, PostBody, Callout, FAQ, PostCTA } from
 export default function BlogFullStack() {
   return (
     <>
-      <PostCover gradient="linear-gradient(135deg,#0a2420 0%,#0d9e87 60%,#e8622a 100%)" icon="⚡" />
+      <PostCover gradient="linear-gradient(135deg,#1f0a12 0%,#8a1c3c 60%,#e58b6a 100%)" icon="⚡" />
       <PostLayout>
         <PostHero
           category="Development"

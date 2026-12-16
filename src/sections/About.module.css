@@ -18,8 +18,8 @@
   object-fit: cover;
   object-position: right center;
   border-radius: var(--r-xl);
-  border: 1px solid rgba(13,158,135,0.35);
-  box-shadow: 0 0 40px rgba(13,158,135,0.12);
+  border: 1px solid rgba(224,106,140,0.35);
+  box-shadow: 0 0 40px rgba(224,106,140,0.12);
   display: block;
 }
 
@@ -39,7 +39,7 @@
 .cornerNum {
   font-family: var(--display);
   font-size: 28px; font-weight: 800;
-  color: var(--orange);
+  color: var(--accent);
 }
 
 .cornerLbl { font-size: 11px; color: var(--text-2); text-align: center; }
@@ -71,4 +71,8 @@
   transition: all 0.15s;
 }
 
-.socialBtn:hover { border-color: var(--teal); color: var(--teal); }
+.socialBtn:hover { border-color: var(--brand); color: var(--brand); }
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; gap: 40px; }
+}

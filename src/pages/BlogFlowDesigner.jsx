@@ -3,7 +3,7 @@ import PostLayout, { PostCover, PostHero, PostBody, Callout, FAQ, PostCTA } from
 export default function BlogFlowDesigner() {
   return (
     <>
-      <PostCover gradient="linear-gradient(135deg,#0a1a2e 0%,#0d4d6e 50%,#0d9e87 100%)" icon="🔁" />
+      <PostCover gradient="linear-gradient(135deg,#2a0d1a 0%,#5c1229 50%,#8a1c3c 100%)" icon="🔁" />
       <PostLayout>
         <PostHero
           category="ServiceNow"

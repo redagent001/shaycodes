@@ -38,19 +38,9 @@ export default function Hero() {
             </a>
             <a href="#projects" className="btn btn-outline btn-lg">View my work</a>
           </div>
-
-          <div className={styles.stats}>
-            {[
-              { num: '30+',  lbl: 'Projects shipped' },
-              { num: '5+',   lbl: 'Years building' },
-              { num: '100%', lbl: 'Client satisfaction' },
-            ].map(({ num, lbl }) => (
-              <div key={lbl} className={styles.stat}>
-                <div className={styles.statNum}>{num}</div>
-                <div className={styles.statLbl}>{lbl}</div>
-              </div>
-            ))}
-          </div>
+          <p className={styles.bookNote}>
+            Discovery calls for custom builds are booked through Red Agent Solutions, the development company I run.
+          </p>
         </div>
 
         {/* RIGHT — terminal */}

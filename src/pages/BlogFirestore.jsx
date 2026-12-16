@@ -3,7 +3,7 @@ import PostLayout, { PostCover, PostHero, PostBody, Callout, FAQ, PostCTA } from
 export default function BlogFirestore() {
   return (
     <>
-      <PostCover gradient="linear-gradient(135deg,#0d1a0a 0%,#1a4a0d 40%,#0d9e87 100%)" icon="🔥" />
+      <PostCover gradient="linear-gradient(135deg,#1a0a0f 0%,#4a1226 40%,#8a1c3c 100%)" icon="🔥" />
       <PostLayout>
         <PostHero
           category="Firebase · Backend"

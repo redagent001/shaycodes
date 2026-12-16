@@ -23,7 +23,7 @@
 
 .orb1 {
   width: 600px; height: 600px;
-  background: radial-gradient(circle, rgba(13,158,135,0.18) 0%, transparent 65%);
+  background: radial-gradient(circle, rgba(138,28,60,0.38) 0%, transparent 65%);
   top: -100px; right: -100px;
 }
 
@@ -46,18 +46,18 @@
 .badge {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 5px 14px 5px 10px;
-  background: var(--teal-dim);
-  border: 1px solid rgba(13,158,135,0.25);
+  background: var(--brand-dim);
+  border: 1px solid rgba(224,106,140,0.25);
   border-radius: 99px;
   font-family: var(--mono); font-size: 11px; letter-spacing: 0.8px;
-  color: var(--teal);
+  color: var(--brand);
   margin-bottom: 28px;
   width: fit-content;
 }
 
 .badgeDot {
   width: 6px; height: 6px;
-  background: var(--orange);
+  background: var(--accent);
   border-radius: 50%;
   animation: pulse 2s ease infinite;
 }
@@ -73,7 +73,8 @@
   margin-bottom: 40px;
 }
 
-.actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 56px; }
+.actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.bookNote { font-size: 13px; color: var(--text-2); max-width: 460px; margin-bottom: 40px; }
 
 .stats {
   display: flex; gap: 40px;
@@ -124,22 +125,33 @@
 }
 
 .tLine { display: block; }
-.tPrompt { color: var(--orange); }
+.tPrompt { color: var(--accent); }
 .tCmd    { color: var(--text-1); }
 .tOut    { color: var(--text-2); }
 .tDim    { color: var(--text-3); }
 .tBlue   { color: var(--blue); }
 .tGreen  { color: var(--green); }
-.tTeal   { color: var(--teal); }
-.tOrange { color: var(--orange); }
+.tTeal   { color: var(--brand); }
+.tOrange { color: var(--accent); }
 
 .tCursor {
   display: inline-block;
   width: 8px; height: 14px;
-  background: var(--orange);
+  background: var(--accent);
   border-radius: 1px;
   vertical-align: middle;
   animation: blink 1s step-end infinite;
 }
 
 @keyframes blink { 0%,100%{opacity:1}50%{opacity:0} }
+
+@media (max-width: 900px) {
+  .inner { grid-template-columns: 1fr; gap: 40px; padding: 104px 20px 56px; }
+  .terminal { width: 100%; max-width: 520px; }
+  .orb { max-width: 80vw; max-height: 80vw; }
+  .sub { max-width: none; }
+}
+@media (max-width: 480px) {
+  .actions .btn { width: 100%; justify-content: center; }
+  .terminalBody { font-size: 11px; padding: 12px 14px; overflow-x: auto; }
+}

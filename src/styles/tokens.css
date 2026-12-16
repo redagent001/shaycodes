@@ -1,26 +1,30 @@
 /* src/styles/tokens.css */
 :root {
-  --bg-0:      #111111;
-  --bg-1:      #181818;
-  --bg-2:      #202020;
-  --bg-3:      #2a2a2a;
-  --bg-4:      #333333;
+  --bg-0:      #120e10;
+  --bg-1:      #181316;
+  --bg-2:      #1f191c;
+  --bg-3:      #292226;
+  --bg-4:      #332b30;
 
   --border:     rgba(255,255,255,0.07);
   --border-md:  rgba(255,255,255,0.12);
   --border-hi:  rgba(255,255,255,0.18);
 
-  --text-1: #f2f2f2;
-  --text-2: #9a9a9a;
-  --text-3: #606060;
+  --text-1: #f4eff1;
+  --text-2: #a89fa3;
+  --text-3: #9a9195;
 
-  --teal:       #0d9e87;
-  --teal-dim:   rgba(13,158,135,0.12);
-  --teal-glow:  rgba(13,158,135,0.25);
-  --teal-hi:    #11b89e;
+  /* Brand: maroon. --brand-fill = solid fills (white text on it passes AA);
+     --brand / --brand-hi = lighter tints for text, borders and focus on dark. */
+  --brand-fill:    #8a1c3c;
+  --brand-fill-hi: #a5254b;
+  --brand:         #e06a8c;
+  --brand-hi:      #ee8da8;
+  --brand-dim:     rgba(224,106,140,0.12);
+  --brand-glow:    rgba(138,28,60,0.45);
 
-  --orange:     #e8622a;
-  --orange-dim: rgba(232,98,42,0.12);
+  --accent:     #f0a878;
+  --accent-dim: rgba(240,168,120,0.12);
 
   --green:  #2dd87a;
   --blue:   #4b9ef7;

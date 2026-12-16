@@ -3,7 +3,7 @@
 //   MAILERLITE_API_KEY   — MailerLite API token (v3)
 //   MAILERLITE_GROUP_ID  — optional: group ID to add subscribers to
 
-exports.handler = async function (event) {
+export async function handler(event) {
   if (event.httpMethod !== 'POST') {
     return { statusCode: 405, body: JSON.stringify({ error: 'Method not allowed' }) }
   }

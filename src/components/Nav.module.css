@@ -3,7 +3,7 @@
   height: 64px;
   display: flex; align-items: center; justify-content: space-between;
   padding: 0 48px;
-  background: rgba(17,17,17,0.8);
+  background: rgba(18,14,16,0.8);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid transparent;
   transition: border-color 0.3s;
@@ -21,7 +21,7 @@
 
 .logoDot {
   width: 8px; height: 8px;
-  background: var(--teal);
+  background: var(--brand);
   border-radius: 50%;
   display: inline-block;
   animation: blink 2.4s ease infinite;
@@ -44,3 +44,32 @@
 .link:hover { color: var(--text-1); }
 
 .cta { display: flex; gap: 10px; align-items: center; }
+
+.menu { display: contents; }
+.menuBtn { display: none; }
+
+@media (max-width: 900px) {
+  .nav { padding: 0 20px; }
+  .menuBtn {
+    display: inline-flex; flex-direction: column; justify-content: center; gap: 5px;
+    width: 44px; height: 44px; padding: 0 10px;
+    background: transparent; border: 1px solid var(--border-md); border-radius: var(--r-sm);
+    cursor: pointer;
+  }
+  .bar { display: block; height: 2px; background: var(--text-1); border-radius: 2px; }
+  .menu {
+    display: none;
+    position: absolute; top: 64px; left: 0; right: 0;
+    flex-direction: column; align-items: stretch; gap: 8px;
+    padding: 16px 20px 24px;
+    background: var(--bg-0);
+    border-bottom: 1px solid var(--border-md);
+    max-height: calc(100vh - 64px); overflow-y: auto;
+  }
+  .menuOpen { display: flex; }
+  .links { flex-direction: column; align-items: stretch; gap: 0; }
+  .link { display: block; padding: 14px 4px; font-size: 16px; border-bottom: 1px solid var(--border); }
+  .cta { flex-direction: column; align-items: stretch; margin-top: 12px; }
+  .cta :global(.btn) { justify-content: center; padding: 12px 20px; font-size: 14px; }
+}
+
